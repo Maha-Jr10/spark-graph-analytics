@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="GraphX,GraphX.main,GraphX.test,spark-graphx-tp,spark-graphx-tp.main,spark-graphx-tp.test" />
+  </component>
+</project>
